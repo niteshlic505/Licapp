@@ -1,0 +1,48 @@
+{
+  "id": "corporate-modern",
+  "title": "Corporate Modern",
+  "category": "corporate",
+  "aspect": "1200x630",
+  "is3D": false,
+  "placeholders": [
+    {
+      "key": "photo",
+      "x": 80,
+      "y": 165,
+      "w": 300,
+      "h": 300,
+      "shape": "square"
+    },
+    {
+      "key": "name",
+      "x": 420,
+      "y": 200,
+      "fontSize": 32,
+      "fontWeight": "bold"
+    },
+    {
+      "key": "logo",
+      "x": 420,
+      "y": 100,
+      "w": 100,
+      "h": 100
+    },
+    {
+      "key": "plan",
+      "x": 420,
+      "y": 260,
+      "fontSize": 24
+    },
+    {
+      "key": "tagline",
+      "x": 420,
+      "y": 310,
+      "fontSize": 18
+    }
+  ],
+  "styles": {
+    "bgGradient": "linear-gradient(90deg, #667eea 0%, #764ba2 100%)",
+    "shadow": "medium",
+    "borderRadius": 15
+  }
+}

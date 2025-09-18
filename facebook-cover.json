@@ -1,0 +1,48 @@
+{
+  "id": "facebook-cover",
+  "title": "Facebook Cover",
+  "category": "social",
+  "aspect": "1200x630",
+  "is3D": false,
+  "placeholders": [
+    {
+      "key": "photo",
+      "x": 100,
+      "y": 165,
+      "w": 300,
+      "h": 300,
+      "shape": "circle"
+    },
+    {
+      "key": "name",
+      "x": 450,
+      "y": 200,
+      "fontSize": 36,
+      "fontWeight": "bold"
+    },
+    {
+      "key": "logo",
+      "x": 450,
+      "y": 100,
+      "w": 120,
+      "h": 120
+    },
+    {
+      "key": "plan",
+      "x": 450,
+      "y": 260,
+      "fontSize": 28
+    },
+    {
+      "key": "tagline",
+      "x": 450,
+      "y": 320,
+      "fontSize": 22
+    }
+  ],
+  "styles": {
+    "bgGradient": "linear-gradient(90deg, #4267B2 0%, #898F9C 100%)",
+    "shadow": "medium",
+    "borderRadius": 10
+  }
+}

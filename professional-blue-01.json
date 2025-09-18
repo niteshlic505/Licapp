@@ -1,0 +1,49 @@
+{
+  "id": "professional-blue-01",
+  "title": "Professional Blue 3D",
+  "category": "professional",
+  "aspect": "1080x1080",
+  "is3D": true,
+  "placeholders": [
+    {
+      "key": "photo",
+      "x": 100,
+      "y": 150,
+      "w": 300,
+      "h": 300,
+      "shape": "circle"
+    },
+    {
+      "key": "name",
+      "x": 450,
+      "y": 200,
+      "fontSize": 28,
+      "fontWeight": "bold"
+    },
+    {
+      "key": "logo",
+      "x": 450,
+      "y": 50,
+      "w": 100,
+      "h": 100
+    },
+    {
+      "key": "plan",
+      "x": 450,
+      "y": 250,
+      "fontSize": 22
+    },
+    {
+      "key": "tagline",
+      "x": 450,
+      "y": 290,
+      "fontSize": 16
+    }
+  ],
+  "styles": {
+    "bgGradient": "linear-gradient(145deg, #1e3c72 0%, #2a5298 100%)",
+    "shadow": "deep",
+    "perspective": 15,
+    "borderRadius": 25
+  }
+}

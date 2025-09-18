@@ -1,0 +1,48 @@
+{
+  "id": "instagram-post",
+  "title": "Instagram Post",
+  "category": "social",
+  "aspect": "1080x1080",
+  "is3D": false,
+  "placeholders": [
+    {
+      "key": "photo",
+      "x": 150,
+      "y": 150,
+      "w": 350,
+      "h": 350,
+      "shape": "circle"
+    },
+    {
+      "key": "name",
+      "x": 540,
+      "y": 250,
+      "fontSize": 30,
+      "fontWeight": "bold"
+    },
+    {
+      "key": "logo",
+      "x": 540,
+      "y": 150,
+      "w": 120,
+      "h": 120
+    },
+    {
+      "key": "plan",
+      "x": 540,
+      "y": 300,
+      "fontSize": 24
+    },
+    {
+      "key": "tagline",
+      "x": 540,
+      "y": 350,
+      "fontSize": 18
+    }
+  ],
+  "styles": {
+    "bgGradient": "linear-gradient(45deg, #405de6, #5851db, #833ab4, #c13584, #e1306c, #fd1d1d)",
+    "shadow": "medium",
+    "borderRadius": 20
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "whatsapp-status-01",
+  "title": "WhatsApp Status",
+  "category": "social",
+  "aspect": "1080x1920",
+  "is3D": false,
+  "placeholders": [
+    {
+      "key": "photo",
+      "x": 340,
+      "y": 400,
+      "w": 400,
+      "h": 400,
+      "shape": "circle"
+    },
+    {
+      "key": "name",
+      "x": 540,
+      "y": 850,
+      "fontSize": 36,
+      "fontWeight": "bold",
+      "textAlign": "center"
+    },
+    {
+      "key": "logo",
+      "x": 100,
+      "y": 100,
+      "w": 150,
+      "h": 150
+    },
+    {
+      "key": "plan",
+      "x": 540,
+      "y": 920,
+      "fontSize": 28,
+      "textAlign": "center"
+    },
+    {
+      "key": "tagline",
+      "x": 540,
+      "y": 1000,
+      "fontSize": 24,
+      "textAlign": "center"
+    }
+  ],
+  "styles": {
+    "bgGradient": "linear-gradient(180deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%)",
+    "shadow": "medium",
+    "borderRadius": 0
+  }
+}

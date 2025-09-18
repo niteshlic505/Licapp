@@ -1,0 +1,49 @@
+{
+  "id": "luxury-gold-3d",
+  "title": "Luxury Gold 3D",
+  "category": "luxury",
+  "aspect": "1080x1350",
+  "is3D": true,
+  "placeholders": [
+    {
+      "key": "photo",
+      "x": 150,
+      "y": 300,
+      "w": 400,
+      "h": 400,
+      "shape": "circle"
+    },
+    {
+      "key": "name",
+      "x": 600,
+      "y": 400,
+      "fontSize": 34,
+      "fontWeight": "bold"
+    },
+    {
+      "key": "logo",
+      "x": 600,
+      "y": 250,
+      "w": 150,
+      "h": 150
+    },
+    {
+      "key": "plan",
+      "x": 600,
+      "y": 460,
+      "fontSize": 26
+    },
+    {
+      "key": "tagline",
+      "x": 600,
+      "y": 510,
+      "fontSize": 22
+    }
+  ],
+  "styles": {
+    "bgGradient": "linear-gradient(135deg, #f7971e 0%, #ffd200 100%)",
+    "shadow": "deep",
+    "perspective": 22,
+    "borderRadius": 35
+  }
+}
